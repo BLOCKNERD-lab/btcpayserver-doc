@@ -1,52 +1,78 @@
 # (4) What's Next?
 
-After you've connected your wallet to your BTCPay, you can explore various built in tools in the software. See the full list of Use Cases [here](./UseCase.md).
+After you've connected your wallet to your BTCPay Server, you can start accepting payments and explore the different ways to use your instance. See the full list of use cases [here](./UseCase.md).
 
-## Creating the Point of Sale App
+## Accepting Payments
 
-BTCPay has a PoS app which you can use to receive payments from your customers directly or to receive donations. To **create the POS app**, you need to have a store created in BTCPay. View PoS instructions [here](./Apps.md#point-of-sale-app).
+If you want to quickly request a payment from a customer, client, or friend, try the **Payment Requests** feature.
 
-## Creating the Crowdfund App
+Payment Requests allow you to create custom invoices that can be shared via a link. The payer can complete the payment at any time, and BTCPay automatically updates the BTC exchange rate at the moment of payment.
 
-Create a **crowdfunding campaign using BTCPay**. Unlike traditional crowdfunding platforms, the creator of the campaign is the owner of the platform. Funds go directly to the creator’s wallet without any fees. View Crowdfund instructions [here](./Apps.md#crowdfunding-app).
+View Payment Request instructions [here](./PaymentRequests.md).
 
-## Creating the Payment Request
+## Plugins
 
-Create **custom invoices which can be shared with others**, by sending a link to your payment request. Users can pay the request at any time. BTCPay automatically updates the BTC exchange rate at the time of payment. View Payment Request instructions [here](./PaymentRequests.md).
+BTCPay Server includes a flexible plugin system that allows you to extend its functionality. Some plugins are available by default and provide powerful ways to accept payments:
 
-## Creating the Pay Button
+### Point of Sale (PoS) Plugin
 
-**Pay buttons** are great when you have a fixed amount for a product or a donation. You can easily embed the button into HTML. When the customer or a visitor clicks on the button, BTCPay displays a checkout page and an invoice for them. View Pay Button instructions [here](./Apps.md#payment-button).
+The Point of Sale plugin allows you to accept in-person payments or donations through a simple interface.
 
-## Connecting your BTCPay store to your e-commerce platform
+To use the Point of Sale plugin, you need to have a store created in BTCPay.
 
-Depending on the CMS you're using, you can easily connect BTCPay to your online store. Currently, BTCPay offers following integrations :
+View PoS plugin instructions [here](./Plugins.md#point-of-sale-app).
+
+### Crowdfunding Plugin
+
+The Crowdfunding plugin enables you to create fundraising campaigns directly on your BTCPay Server.
+
+Unlike traditional crowdfunding platforms, you remain in full control — funds go directly to your wallet without any intermediary fees.
+
+View Crowdfunding plugin instructions [here](./Plugins.md#crowdfunding-app).
+
+### Pay Button Plugin
+
+The Pay Button plugin is ideal for fixed-price products or donations.
+
+You can embed a payment button into your website, and when a user clicks it, BTCPay generates a checkout page and invoice.
+
+View Pay Button plugin instructions [here](./Plugins.md#payment-button).
+
+These plugins are a great starting point. You can also explore additional plugins to further extend your BTCPay Server’s capabilities.
+
+To discover more, visit the `Manage Plugins` section in your BTCPay instance or browse the [BTCPay Server Plugin Directory](https://plugin-builder.btcpayserver.org/).
+
+## E-commerce Integrations
+
+If you run an online store, you can connect BTCPay Server to your e-commerce platform.
+
+BTCPay currently supports integrations with:
 
 - [WooCommerce](./WooCommerce.md)
 - [Shopify](./Shopify.md)
 - [Drupal](./Drupal.md)
-- [Magneto](./Magento.md)
+- [Magento](./Magento.md)
 - [PrestaShop](./PrestaShop.md)
-- [Custom integration](./CustomIntegration.md)
 - [Wix](./Wix.md)
 - [Odoo](./Odoo.md)
-- [Big Commerce](./BigCommerce.md)
+- [BigCommerce](./BigCommerce.md)
 - [Invoice Ninja](./InvoiceNinja.md)
-- ...and many more, check out the "Integrations" section on the left sidebar.
+- [Custom integration](./CustomIntegration.md)
 
-## Extending BTCPay Server: Plugins
+...and many more. Check out the **Integrations** section in the sidebar for the full list.
 
-BTCPay Server is more than just a payment processor - it can be personalized to your preference. Plugins allow you customize your BTCPay Server, and tailor your instance to suit your specific needs.
+## Merchant Directory
 
-Every project is unique. Whether you're a freelancer, running a physical store, an online store, managing a creative project, or building, there's a good chance a plugin exists to solve your specific workflow challenge. 
+You can submit your business to the public, voluntary BTCPay Server merchant directory:
 
-Need something custom? Click on the `Manage Plugin` section on your BTCPay instance or take a look into our [BTCPay Server Plugin Directory](https://plugin-builder.btcpayserver.org/).
-
+https://directory.btcpayserver.org
 
 ## Join the BTCPay Community
 
-BTCPay Server is an open-source project, not a company. We rely on a network of diverse contributors and users to provide support for numerous use-cases. Join us in improving, learning, and building BTCPay.
+BTCPay Server is an open-source project supported by a global community of contributors and users.
 
-If you have questions, try searching our [FAQ Section](./FAQ/readme.md) or join the [BTCPay Community](./Community.md) and share questions and ideas for improvement.
+If you have questions, try searching our [FAQ Section](./FAQ/readme.md) or join the [BTCPay Community](./Community.md) to ask questions and share ideas.
 
-If you are a developer, take a look at the [Local Development](../Development/LocalDevelopment.md) guide and help us with any [open issues](https://github.com/btcpayserver/btcpayserver/issues) on GitHub. If you would like to contribute to BTCPay in other ways, check out the [Contribution Guide](./Contribute.md) for ideas.
+If you are a developer, check out the [Local Development](../Development/LocalDevelopment.md) guide and explore [open issues](https://github.com/btcpayserver/btcpayserver/issues) on GitHub.
+
+To contribute in other ways, see the [Contribution Guide](./Contribute.md).
